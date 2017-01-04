@@ -6,6 +6,7 @@ There are four possible icons, each one listed below
 - Spanner, representing it is currently building
 or
 - Exclamation mark, representing the repository doesn't exist
+
 ### Colours
 Each state also has a colour
 - Green, representing the build passed
