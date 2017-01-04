@@ -1,2 +1,5 @@
 [[Installation|installation]]
+
+***
+
 [[Configuration|Configuration]]
