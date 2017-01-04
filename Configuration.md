@@ -1,12 +1,8 @@
 Inside the `views` directory, add as many `.json` files, each one representing a view.
-The `json` file should be in the format of
+Each line in the `.json` file should be in the format of
 ```json
-{
-   "Name":"URL",
-   "Second Name":"Second URL",
-   "More names":"and URLs"
-}
+   "Name":"URL"
 ```
 where `Name` is the name to show on the screen, and `URL` is the repository name, e.g. `egkoppel/travis-radiator`.
-Then on the computer go to `url of radiator/index.html?name=name`, where `url of radiator` is the URL of your radiator, e.g. [`egkoppel.github.io/travis-radiator`](http://egkoppel.github.io/travis-radiator) and `name` is the name of your view, excluding the `.json` extension, e.g. if you have a view file called `myview.json`, then `name` would be `myview`.
-Since the bars do not shrink, there is a maximum to the number of repositories in a single view. This will depend on your screen.
+Then on the computer that the radiator is running on go to `url of radiator/index.html?name=view`, where `url of radiator` is the URL of your radiator, e.g. [`egkoppel.github.io/travis-radiator`](http://egkoppel.github.io/travis-radiator) and `view` is the name of the file representing that view, excluding the `.json` extension, e.g. if you have a view file called `myview.json`, then `view` would be replaced with `myview`.
+You can have multiple view files, and each one would be shown by changing the `name` parameter in the URL
