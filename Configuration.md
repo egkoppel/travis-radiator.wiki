@@ -4,7 +4,7 @@ The `json` file should be in the format of
 {
    "Name":"URL",
    "Second Name":"Second URL",
-   etc.
+   "More names":"and URLs"
 }
 ```
 where `Name` is the name to show on the screen, and `URL` is the repository name, e.g. `egkoppel/travis-radiator`.
