@@ -1,3 +1,3 @@
 [[Installation|installation]]
-***
+
 [[Configuration|Configuration]]
