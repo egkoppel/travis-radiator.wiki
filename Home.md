@@ -1,1 +1,1 @@
-For installation see the [[installation guide|installation]]. If you have already installed it, but wish to configure it, please see the [[configuration guide|configuration]].
+For installation see the [[installation guide|installation]]. If you have already installed it, but wish to configure it, please see the [[configuration guide|configuration]]. For information about the colouring scheme and icons, please see the [[colour and icon guide|colours and icons]].
