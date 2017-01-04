@@ -2,4 +2,4 @@
 
 [[Configuration|Configuration]]
 ***
-[[Guide to colours and icons|Bars]]
+[[Guide to colours and icons|colours and icons]]
