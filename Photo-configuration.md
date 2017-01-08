@@ -3,3 +3,5 @@ For each developer/user place a .png image in the photos directory (preferably w
 username (filename without extension):message
 ```
 The username will be used to set the background photo of the card.
+
+For more information about the colouring scheme and icons, see the [[colouring and icons guide|Colours and Icons]].
