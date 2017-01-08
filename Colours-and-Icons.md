@@ -1,4 +1,5 @@
-On the left hand side of the bar, is the name of the repository (the key in the `.json` file) and next to it an icon representing the current build status. On the right hand side, is the last commit message.
+On the card, there is a photo with a few lines of text below it. The photo represents the user who made the change. Underneath the photo, is the name of the repository (the key in the `.json` file). Underneath that is the build status, and at the bottom is the commit message. In the top right corner there is an icon showing the build status, and the status is also shown by the background color of the card.
+
 ### Icons
 There are four possible icons, each one listed below
 - Tick, representing the build passed
