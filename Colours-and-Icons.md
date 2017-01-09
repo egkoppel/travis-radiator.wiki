@@ -26,19 +26,22 @@ Screenshots are below
 <img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/green.png" width="800">
 </kbd>
 
-Passed build
+**Passed build**
+
 No users specified
 ***
 <kbd>
 <img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/red.png" width="800">
 </kbd>
 
-Failed build
+**Failed build**
+
 Two users specified
 ***
 <kbd>
 <img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/blue.png" width="800">
 </kbd>
 
-Build in progress
+**Build in progress**
+
 More than five users specified
