@@ -1,13 +1,12 @@
-On the card, there is a photo with a few lines of text below it. The photo represents the user who made the change. Underneath the photo, is the name of the repository (the key in the `.json` file). Underneath that is the build status, and at the bottom is the commit message. In the top right corner there is an icon showing the build status, and the status is also shown by the background color of the card.
+On the card, there is a colored bar with photos on it, and a few lines of text below it. The photos represent the users who made the change (up to 11). Underneath the photo, is the name of the repository (the key in the `.json` file) and underneath that is the commit message. In the top right corner there is an icon showing the build status, and the status is also shown by the background color of the card. If the repository does not exist, or is not set up with Travis, it will not show.
 
 ### Icons
-There are four possible icons, each one listed below
+There are three possible icons, each one listed below
 - Tick, representing the build passed
 - Bug, representing the build failed
-- Spanner, representing it is currently building
 
 or
-- Exclamation mark, representing the repository doesn't exist (or there is no internet)
+- Spanner, representing it is currently building
 
 Screenshots are below
 
@@ -15,10 +14,9 @@ Screenshots are below
 Each state also has a colour
 - Green, representing the build passed
 - Red, representing the build failed
-- Blue, representing it is currently building
 
 or
-- Grey, representing the repository doesn't exist (or there is no internet)
+- Blue, representing it is currently building
 
 Screenshots are below
 
@@ -35,7 +33,3 @@ Failed build
 <img src="https://egkoppel.github.io/travis-radiator/images/blue.png" width="350">
 
 Build in progress
-***
-<img src="https://egkoppel.github.io/travis-radiator/images/grey.png" width="350">
-
-Non existent repository (or there is no internet)
