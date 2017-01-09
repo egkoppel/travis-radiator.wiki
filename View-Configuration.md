@@ -1,4 +1,4 @@
-Inside the `views` directory, add as many `.json` files, each one representing a view. The name of the view will be shown at the top of the radiator.
+Inside the `views` directory, add as many `.json` files, each one representing a view. The name of the view will be shown at the top of the radiator (it can have spaces).
 Each line in the `.json` file should be in the format of
 ```json
    "Name":"URL"
