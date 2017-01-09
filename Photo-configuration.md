@@ -1,4 +1,4 @@
-For each developer/user place a .png image in the photos directory named with their username (each photo is cropped into a circle). Do not remove `more.png` (used when there are more than 5 users who made a commit) or `none.png` (used when there are no users specified). Then, when they make a commit, the commit message should be in the format of
+For each developer/user place a `.png` image in the photos directory named with their username (each photo is cropped into a circle). Do not remove `more.png` (used when there are more than 5 users who made a commit) or `none.png` (used when there are no users specified). Then, when they make a commit, the commit message should be in the format of
 ```
 usernames separated by slashes:message
 ```
