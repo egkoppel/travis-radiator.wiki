@@ -22,14 +22,14 @@ Screenshots are below
 
 ***
 ### Screenshots
-<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/green.png" width="800">
+<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/green.png" width="800" style="border:5px solid black">
 
 Passed build
 ***
-<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/red.png" width="800">
+<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/red.png" width="800" style="border:5px solid black">
 
 Failed build
 ***
-<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/blue.png" width="800">
+<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/blue.png" width="800" style="border:5px solid #002560">
 
 Build in progress
