@@ -1,4 +1,4 @@
-On the card, there is a colored bar with photos on it, and a few lines of text below it. The photos represent the users who made the change (up to 11). Underneath the photo, is the name of the repository (the key in the `.json` file) and underneath that is the commit message. In the top right corner there is an icon showing the build status, and the status is also shown by the background color of the card. If the repository does not exist, or is not set up with Travis, it will not show.
+On the card, there is a colored bar with photos on it, and a few lines of text below it. The photos represent the users who made the change (up to 5). If there are more than five users, the last one will be replaced with a plus sign, and if no users are specified, it will show a placeholder image. Underneath the photo, is the name of the repository (the key in the `.json` file) and underneath that is the commit message. In the top right corner there is an icon showing the build status, and the status is also shown by the background color of the card. If the repository does not exist, or is not set up with Travis, it will not show.
 
 ### Icons
 There are three possible icons, each one listed below
@@ -22,14 +22,14 @@ Screenshots are below
 
 ***
 ### Screenshots
-<img src="https://egkoppel.github.io/travis-radiator/images/green.png" width="800">
+<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/green.png" width="800">
 
 Passed build
 ***
-<img src="https://egkoppel.github.io/travis-radiator/images/red.png" width="800">
+<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/red.png" width="800">
 
 Failed build
 ***
-<img src="https://egkoppel.github.io/travis-radiator/images/blue.png" width="800">
+<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/blue.png" width="800">
 
 Build in progress
