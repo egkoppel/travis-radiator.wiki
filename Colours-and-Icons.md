@@ -36,7 +36,7 @@ More than five users
 
 **Failed build**
 
-No users
+Two users
 ***
 <kbd>
 <img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/blue.png" width="800">
@@ -44,4 +44,4 @@ No users
 
 **Build in progress**
 
-Two users
+No users
