@@ -5,5 +5,16 @@ The radiator does support add to homescreen on Android and iOS and will appear a
 The radiator looks like this
 
 <kbd>
-<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/radiator.png" width="800px">
+<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/web.png" width="800px">
 </kbd>
+
+**Webpage**
+***
+<kbd>
+<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/android-chrome.png" width="400px">
+</kbd>
+<kbd>
+<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/android-app.png" width="400px">
+</kbd>
+
+**Android running in browser (left), Android running as web app**
