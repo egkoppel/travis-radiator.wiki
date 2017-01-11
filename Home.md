@@ -17,4 +17,13 @@ The radiator looks like this
 <img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/android-app.png" width="300px">
 </kbd>
 
-**Android running in browser (left), Android running as web app**
+**Android running in browser (left), Android running as web app (right)**
+***
+<kbd>
+<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/ios-web.png" width="300px">
+</kbd>
+<kbd>
+<img src="https://raw.githubusercontent.com/wiki/egkoppel/travis-radiator/images/ios-app.png" width="300px">
+</kbd>
+
+**iOS running in browser (left), iOS running as web app (right)**
